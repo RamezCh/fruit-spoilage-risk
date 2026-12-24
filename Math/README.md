@@ -4,6 +4,8 @@ Eighty-five short lessons, one for every mathematical idea used in this project,
 
 ![A boosting model learns a curve tree by tree](images/54-gradient-boosting.gif)
 
+The practice, from cleaning the data to reporting the limits, is next door in [Machine Learning](../Machine-Learning/README.md).
+
 ## How to use it
 
 - **In a hurry?** Read *Intuition* and look at the picture.

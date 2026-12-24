@@ -33,6 +33,7 @@ Boosting's lead in error rate is small but detectable: 0.25 percentage points, 9
 | [`fruit_spoilage_risk.ipynb`](fruit_spoilage_risk.ipynb) | Full report with code, plots and bibliography, already executed |
 | [`slides/slides.pdf`](slides/slides.pdf) | 20-minute presentation |
 | [`docs/explained_in_3_levels.md`](docs/explained_in_3_levels.md) | Every concept explained for a kid, a teenager and a data scientist |
+| [`Machine-Learning/`](Machine-Learning/README.md) | 52 illustrated lessons on the machine learning ideas behind the project, each with a page on its history |
 | [`Math/`](Math/README.md) | 85 illustrated lessons on the maths behind the project, each with a page on its history |
 | [`data/`](data/) | The original data set and its licence |
 
