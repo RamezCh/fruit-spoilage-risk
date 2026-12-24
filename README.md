@@ -11,8 +11,11 @@ Average of 10 seeds on 3,115 rows that were locked until the end:
 | Model | Accuracy | Mistakes | Missed `Bad` rows (of 1,361) | Log loss | Training time |
 |---|---|---|---|---|---|
 | Logistic regression | 91.8 % | 256 | 77 | 0.267 | 0.003 s |
+| Logistic regression + fruit terms* | 99.0 % | 31 | 3 | 0.056 | not measured |
 | MLP | 99.3 % | 20.5 | 10.3 | 0.025 | 1.7 s |
 | **Gradient boosting** | **99.6 %** | **12.6** | **4.1** | **0.019** | **0.04 s** |
+
+\* Same linear model, plus each sensor multiplied by each fruit, so every fruit gets its own slopes. It was chosen on the development data (cross-validation: 91.6 % to 98.6 %) but added after the test set had been opened. It misses few risky rows and raises more false alarms (28).
 
 Boosting's lead in error rate is small but detectable: 0.25 percentage points, 95 % bootstrap interval 0.08 to 0.45. On the standard 400-row test set the two methods cannot be told apart.
 

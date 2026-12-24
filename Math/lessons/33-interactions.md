@@ -34,7 +34,7 @@ Effect of CO₂ for bananas: $w_1=-2$. For pineapples (switch $x_2=1$) with $w_{
 
 ## In our project
 
-Logistic regression has no product terms. It stops at 92 % and makes most of its mistakes on bananas (32.5 % wrong) and pineapples (11.1 %). The MLP builds interactions with its hidden layers. A tree with $J$ leaves has $J-1$ splits and can combine up to $J-1$ inputs. That fits our finding that 3-leaf trees were usually too weak.
+Plain logistic regression has no product terms. It stops at 92 % and makes most of its mistakes on bananas (32.5 % wrong) and pineapples (11.1 %). With the 16 products of fruit and sensor as extra inputs it reaches 99.0 % (Sections 3.2 and 4.2 of the notebook). The MLP builds interactions with its hidden layers. A tree with $J$ leaves has $J-1$ splits and can combine up to $J-1$ inputs. That fits our finding that 3-leaf trees were usually too weak.
 
 ## Common trap
 

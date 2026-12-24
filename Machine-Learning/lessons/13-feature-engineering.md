@@ -36,7 +36,7 @@ Fruit as four switches, light as $\log(1+x)$, everything numeric standardized.
 
 For the network preparation is a question of life and death, for boosting it is irrelevant.
 
-**The biggest surprise:** we gave logistic regression 16 extra columns, each sensor multiplied by each fruit switch. On the 3,115 test rows it rose from 91.8 to **99.0 %**. The "too simple" model had only been missing the right clues.
+**The biggest surprise:** we gave logistic regression 16 extra columns, each sensor multiplied by each fruit switch. On the 3,115 test rows it rose from 91.8 to **99.0 %**. The "too simple" model had only been missing the right clues. This check is now part of the notebook (Sections 3.2 and 4.2).
 
 ## Common trap
 

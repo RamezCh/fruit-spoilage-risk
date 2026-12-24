@@ -25,7 +25,7 @@ All points with $z=0$ form a straight line, a plane, or its counterpart in more 
 
 Nine numbers (8 weights and a bias) reach 91.8 %. The mistakes are revealing: **32.5 % of all bananas** are wrong and 11.1 % of the pineapples, but only 0.8 % of the oranges. The model found the common trend, and bananas run against it.
 
-*Extra experiment (not in the notebook):* with one weight per sensor **and fruit** the same method reaches 99.0 %. The border is still straight, but in a larger space, and there it is allowed to tilt differently for each fruit.
+*Sections 3.2 and 4.2 of the notebook:* with one weight per sensor **and fruit** the same method reaches 99.0 %. The border is still straight, but in a larger space, and there it is allowed to tilt differently for each fruit.
 
 ## When to use it
 

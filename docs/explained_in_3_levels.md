@@ -136,9 +136,9 @@ Both methods are driven by $p-y$. **Proper scoring rule:** if the true probabili
 
 🧒 **Kid.** Before cheering, ask how well a lazy student does who always writes "good".
 
-🧑 **Teenager.** Always answering "Good" gives 56 %. **Logistic regression**, which draws one straight border, gives about 92 %. Our two real methods reach above 99 %. So the problem needs bends and corners, not one straight line.
+🧑 **Teenager.** Always answering "Good" gives 56 %. **Logistic regression**, which draws one straight border, gives about 92 %. Our two real methods reach above 99 %. So one straight line for all fruits is not enough. If we let **every fruit have its own line**, the same simple model jumps to about 99 %. Warm is risky for oranges and pineapples but good for bananas, and one shared line cannot say both.
 
-🧑‍🔬 **Data scientist.** Logistic regression: $z=w^\top x+b$, convex loss, 9 parameters (8 weights and a bias), a linear decision boundary in the transformed inputs. scikit-learn adds a mild L2 penalty by default ($C=1$). CV log loss: majority 0.685 (the entropy of the class prior), logistic regression 0.269, untuned boosting 0.025, untuned MLP 0.044.
+🧑‍🔬 **Data scientist.** Logistic regression: $z=w^\top x+b$, convex loss, 9 parameters (8 weights and a bias), a linear decision boundary in the transformed inputs. scikit-learn adds a mild L2 penalty by default ($C=1$). CV log loss: majority 0.685 (the entropy of the class prior), logistic regression 0.269, untuned boosting 0.025, untuned MLP 0.044. Adding the 16 products fruit indicator × scaled sensor (24 inputs, 25 parameters) gives every fruit its own slopes: CV accuracy 0.916 → 0.986, log loss 0.269 → 0.067; on the 3,115-row test set 91.8 → 99.0 %, 256 → 31 mistakes, 3 missed `Bad` rows and 28 false alarms. The test-set check was added after the test sets had been opened and nothing was selected with it. Most of the apparent nonlinearity is therefore the fruit × sensor interaction; trees and MLP learn it without being told.
 
 ---
 
